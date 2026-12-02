@@ -4,7 +4,7 @@
 
 For the **ZIP**, choose **Extract All**, open the extracted **Windows** folder, and double-click **ClubZed.exe**. Keep the folder together. For the **installer**, download and double-click **Install-Club-Zed.cmd**. It checks the download, installs it in your Windows account, and opens the game. Run it again to update.
 
-The download is about 1.84 GB. You need 64-bit Windows and a DirectX 12 GPU with Shader Model 6 support. If Windows asks for the Visual C++ runtime, use the bundled installer under `Windows/Engine/Extras/Redist/en-us`.
+The download is about 1.86 GB. You need 64-bit Windows and a DirectX 12 GPU with Shader Model 6 support. If Windows asks for the Visual C++ runtime, use the bundled installer under `Windows/Engine/Extras/Redist/en-us`.
 
 ### Explore the estate
 
