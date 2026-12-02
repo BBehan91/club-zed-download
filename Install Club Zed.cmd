@@ -90,7 +90,9 @@ try {
             }
           } finally {$archive.Dispose()}
         }
-        if(-not (Test-Path (Join-Path $game 'ClubZed\Binaries\Win64\ClubZed.exe'))){throw 'The game executable is missing from the download.'}
+        foreach($required in @('ClubZed.exe','ClubZed\Binaries\Win64\ClubZed.exe','Launcher.ps1')){
+            if(-not (Test-Path -LiteralPath (Join-Path $game $required) -PathType Leaf)){throw ('The download is missing '+$required)}
+        }
         Set-Content -LiteralPath $complete -Value $release.sha256
         # These exact files were created in this version's download cache.
         foreach($cacheFile in ($partFiles+@($zip))){Remove-Item -LiteralPath $cacheFile -Force}
@@ -115,11 +117,11 @@ try {
         $shortcut.Arguments='-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "'+(Join-Path $game 'Launcher.ps1')+'"'
         $shortcut.WorkingDirectory=$game
         $shortcut.IconLocation=(Join-Path $game 'ClubZed.exe')+',0'
-        $shortcut.Description='Play Club Zed - solo or with friends'
+        $shortcut.Description='Explore the Club Zed estate'
         $shortcut.Save()
     }
     Write-Host 'Installed! Use the Club Zed desktop shortcut to play.' -ForegroundColor Green
-    Write-Host 'Multiplayer: install Tailscale, accept your host invitation, and enter the host address and password.'
+    Write-Host 'The game opens directly into the estate. Run this installer again to update.'
     if(-not $NoLaunch){Start-Process (Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe') -ArgumentList ('-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "'+(Join-Path $game 'Launcher.ps1')+'"') -WindowStyle Hidden}
 } catch {Write-Host ('Installation stopped: '+$_.Exception.Message) -ForegroundColor Red;exit 1}
 finally {if($locked){$mutex.ReleaseMutex()};$mutex.Dispose()}

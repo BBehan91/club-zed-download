@@ -1,15 +1,13 @@
 # Club Zed — Exploration Preview
 
-## [Download the Windows game](https://github.com/BBehan91/club-zed-download/releases/download/exploration-2026.11.06.1/Club-Zed-Exploration-Windows.zip)
+[Download the Windows game ZIP](https://github.com/BBehan91/club-zed-download/releases/latest/download/Club-Zed-Exploration-Windows.zip) · [Install with a desktop shortcut](https://github.com/BBehan91/club-zed-download/releases/latest/download/Install-Club-Zed.cmd)
 
-Download the ZIP (about 1.88 GB), choose **Extract All**, open the extracted **Windows** folder, and double-click **ClubZed.exe**. Keep the extracted files together.
+For the **ZIP**, choose **Extract All**, open the extracted **Windows** folder, and double-click **ClubZed.exe**. Keep the folder together. For the **installer**, download and double-click **Install-Club-Zed.cmd**. It checks the download, installs it in your Windows account, and opens the game. Run it again to update.
 
-The game opens directly into the current home and woods map. No Unreal Editor, character selection, account, or multiplayer setup is needed.
+The download is about 1.84 GB. You need 64-bit Windows and a DirectX 12 GPU with Shader Model 6 support. If Windows asks for the Visual C++ runtime, use the bundled installer under `Windows/Engine/Extras/Redist/en-us`.
 
-**Controls:** WASD move, mouse look, Shift sprint, Space jump, F flashlight, E interact. Left mouse use/fire, right mouse aim, R reload, G return held tool. Alt+F4 quits.
+### Explore the estate
 
-Requires 64-bit Windows and a DirectX 12 / Shader Model 6 capable GPU. If prerequisites are requested, use the bundled installer under Engine/Extras/Redist.
+A fresh game starts at **6 AM**. A full day and night takes **24 minutes**. Use WASD to move, the mouse to look, Shift to sprint, Space to jump, F for the flashlight, and E to interact. P opens the household phone. In-game activities include putting on the lower deck, fishing at the creek, and chopping wood for the fire pit. Alt+F4 quits.
 
-This is a work-in-progress exploration preview. Some animal rendering and interactions remain unfinished. See the [release notes and checksum](https://github.com/BBehan91/club-zed-download/releases/tag/exploration-2026.11.06.1) for known issues and validation details.
-
-Download the named game ZIP above, **not** GitHub's automatically generated Source code archives. Earlier playtests remain under Releases. Development source is maintained separately.
+[Latest release notes and checksums](https://github.com/BBehan91/club-zed-download/releases/latest) · [Earlier releases](https://github.com/BBehan91/club-zed-download/releases)
